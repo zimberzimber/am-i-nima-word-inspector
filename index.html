@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Am I Nima Word Solver</title>
+    <script type="module" src="index.mjs"></script>
+    <link rel="stylesheet" href="index.css">
+    </link>
+</head>
+
+<body>
+    <input id="save_input" name="save_input" type="file" accept=".es3" />
+
+    <div id="save_meta">
+        <table>
+            <tr>
+                <td id="save_thumbnail_container" rowspan="7">
+                    <img id="save_thumbnail" />
+                    <p id="upload_label">
+                        Click to upload a save file.<br /><br />
+                        Save files located at:<br />
+                        C:\Users\your_name\AppData\LocalLow\HO! Games\Am I Nima
+                    </p>
+                </td>
+            </tr>
+            <tr>
+                <th>Day</th>
+                <td id="save_day">---</td>
+            </tr>
+            <tr>
+                <th>Word Count</th>
+                <td id="save_wordcount">---</td>
+            </tr>
+            <tr>
+                <th>Top Word Count</th>
+                <td id="save_max_wordcount">---</td>
+            </tr>
+            <tr>
+                <th>Playtime</th>
+                <td id="save_playtime">--:--:--</td>
+            </tr>
+            <tr>
+                <th>Loops</th>
+                <td id="save_loops">---</td>
+            </tr>
+            <tr>
+                <th>Game Version</th>
+                <td id="save_version">---</td>
+            </tr>
+        </table>
+    </div>
+
+    <br />
+
+    <div id="word_tables">
+        <details>
+            <summary>Missing Creatable Words</summary>
+            <div id="missing_creatable_words"></div>
+        </details>
+        <br />
+        <details>
+            <summary>Words to Combine with "Tomato Boy"</summary>
+            <div id="missing_tomatoboy_words"></div>
+        </details>
+        <br />
+        <details>
+            <summary>Missing Unobtainable/Uncreatable Words</summary>
+            <div id="missing_uncreatable_words"></div>
+        </details>
+    </div>
+</body>
+
+</html>

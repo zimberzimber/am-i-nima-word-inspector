@@ -1,0 +1,129 @@
+:root {
+    --color-bg-top: black;
+    --color-bg-bot: black;
+    --color-outer-borders: #206A63;
+    --color-inner-borders: rgb(100, 0, 0);
+    --color-font: #C4FFEB;
+    --color-has-word: #56957A;
+    --color-missing-word: #921000;
+}
+
+html {
+    background: linear-gradient(var(--color-bg-top), var(--color-bg-bot));
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    border: 0;
+    color: var(--color-font);
+}
+
+#save_input {
+    display: none;
+}
+
+#save_thumbnail_container {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.hidden {
+    display: none;
+}
+
+.container {
+    background-color: var(--color-bg-bot);
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.combo-container {
+    background-color: var(--color-bg-top);
+    border: 2px solid var(--color-inner-borders);
+    margin: 2px;
+    padding: 0;
+}
+
+.combo-word {
+    padding: 5px;
+    text-align: center;
+}
+
+.has-word {
+    color: var(--color-has-word)
+}
+
+.missing-word {
+    color: var(--color-missing-word)
+}
+
+.word-title {
+    max-width: 100%;
+    background-color: var(--color-bg-top);
+    text-align: center;
+}
+
+#save_thumbnail_container {
+    background-color: black;
+    width: 310px;
+    height: 200px;
+}
+
+table {
+    border-collapse: collapse;
+    border: 2px solid var(--color-inner-borders);
+    font-family: sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+caption {
+    caption-side: bottom;
+    padding: 10px;
+    font-weight: bold;
+}
+
+th,
+td {
+    border: 1px solid var(--color-inner-borders);
+    padding: 8px 10px;
+}
+
+td:last-of-type {
+    text-align: center;
+}
+
+tfoot th {
+    text-align: right;
+}
+
+tfoot td {
+    font-weight: bold;
+}
+
+
+details {
+    border: 1px solid var(--color-outer-borders);
+    border-radius: 4px;
+    padding: 0.5em 0.5em 0;
+}
+
+summary {
+    font-weight: bold;
+    margin: -0.5em -0.5em 0;
+    padding: 0.5em;
+    background-color: black;
+}
+
+details[open] {
+    padding: 0.5em;
+}
+
+details[open] summary {
+    border-bottom: 1px solid var(--color-outer-borders);
+    margin-bottom: 0.5em;
+}
