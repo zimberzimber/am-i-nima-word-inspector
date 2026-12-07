@@ -45,6 +45,17 @@ const update_metadata = () => {
     }
 }
 
+const SAVE_CLEANUP_OPERATIONS = [
+    [/\\“|\\”/g, '\\"'],
+    [/(\d)\s*\:/g, '"$1":']
+]
+
+const load_save_state = (raw_text) => {
+    for (const op of SAVE_CLEANUP_OPERATIONS)
+        raw_text = raw_text.replaceAll(op[0], op[1])
+    save_state.load_state(JSON.parse(raw_text))
+}
+
 const on_file_upload = async (caller) => {
     upload_label.classList.add("hidden")
 
@@ -53,9 +64,7 @@ const on_file_upload = async (caller) => {
         save_state.unload_state()
         return
     }
-
-    const state = JSON.parse(await file.text())
-    save_state.load_state(state)
+    load_save_state(await file.text())
 
     const tomato_boy_words = []
     for (const key in dictionary.tomato_boy) {
