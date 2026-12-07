@@ -68,8 +68,10 @@ const on_file_upload = async (caller) => {
 
     const tomato_boy_words = []
     for (const key in dictionary.tomato_boy) {
-        for (const combo of dictionary.tomato_boy[key]) {
-            tomato_boy_words.push(combo.find(w => w != "Tomato Boy"))
+        if (!save_state.get_word(key)) {
+            for (const combo of dictionary.tomato_boy[key]) {
+                tomato_boy_words.push(combo.find(w => w != "Tomato Boy"))
+            }
         }
     }
 
