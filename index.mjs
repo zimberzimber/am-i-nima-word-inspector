@@ -76,7 +76,7 @@ const on_file_upload = async (caller) => {
     update_metadata()
     build_combo_details(document.getElementById("missing_creatable_words"), dictionary.creatable)
     build_single_word_details(document.getElementById("missing_tomatoboy_words"), tomato_boy_words)
-    build_single_word_details(document.getElementById("missing_uncreatable_words"), dictionary.uncreatable)
+    build_single_word_details(document.getElementById("missing_uncreatable_words"), dictionary.uncreatable.filter(w => !save_state.get_word(w)))
 }
 
 const build_single_word_details = (parent_element, words) => {
